@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+duckdb
+pyarrow
+fastapi
+uvicorn
+streamlit
+matplotlib
+plotly
+joblib
+pydantic
+pytest

@@ -1,0 +1,1 @@
+"""Synthetic wearable data generation."""
